@@ -15,5 +15,5 @@ phl_1,float,high,Probability of having a plasma half-life <1h
 phl_6,float,high,Probability of having a plasma half-life <6h
 phl_12,float,high,Probability of having a plasma half-life <12h
 miclearence,float,high,Probability of having a microsomal intrinsic clearance >= 12 uL/min/mg
-ob_05,float,high,Probability of oral bioavailability >=0.5
-ob_08,float,high,Probability of oral bioavailability >0.8
+ob_02,float,high,Probability of oral bioavailability >=0.2
+ob_08,float,high,Probability of oral bioavailability >=0.8
